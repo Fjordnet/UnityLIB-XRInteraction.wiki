@@ -54,7 +54,7 @@ For further explanation refer to the [[XRUserRoot section|XRUserRoot]].
 
 Contains references to all the necessary prefabs and datums required to construct an XRUser in the game world for a particular headset and platform. You will have one XRUserRootConfig for each XR platform.
 
-For further explanation refer to the [[XRUserRootConfig section|XRUserRoot]].
+For further explanation refer to the [[XRUserRootConfig section|XRUserRootConfig]].
 
 ##### XRInputMap Datum
 
