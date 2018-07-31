@@ -44,9 +44,9 @@ Following is an overview of the base abstractions used to route XR controller da
 
 ##### XRUserRoot Component
 
-This is the entry point into the entire system. This is the only component you need to place in your scene in your order to load an XR user into the environment. This is the component you would access via FindObjectOfType<XRUserRoot> in order to get to the _XRUserHead_ or the _XRUserController_.
+This is the entry point into the entire system. This is the only component you need to place in your scene in your order to load an XR user into the environment. This is the component you would access via FindObjectOfType<XRUserRoot> in order to get to the [[XRUserHead]] or the [[XRUserController]].
 
-The _XRUserRoot_ contains an array of _XRUserRootConfig_ components. Each _XRUserRootConfig_ contains a configuration for a different headset, the _XRUserRoot_ will detect which headset is being used and then search for a corresponding _XRUserRootConfig_ to load all the necessary components for that headset.
+The [[XRUserRoot]] contains an array of [[XRUserRootConfig]] components. Each [[XRUserRootConfig]] contains a configuration for a different headset, the [[XRUserRoot]] will detect which headset is being used and then search for a corresponding [[XRUserRootConfig]] to load all the necessary components for that headset.
 
 For further explanation refer to the [[XRUserRoot section|XRUserRoot]].
 
@@ -66,15 +66,15 @@ For further explanation refer to the [[XRInputMap section|XRInputMap]].
 
 ##### XRUserController Component
 
-This represents a physical controller in the world. An _XRUserController_ must have _XRInteractor_'s placed on GameObjects which are children of it in order to define how the controller will interact with the world.
+This represents a physical controller in the world. An [[XRUserController]] must have [[XRInteractor]]'s placed on GameObjects which are children of it in order to define how the controller will interact with the world.
 
 For further explanation refer to the [[XRUserController section|XRUserController]].
 
 ##### XRInteractor Components
 
-Within the system are the base abstractions of an Interactor and an Interaction.  A _XRInteractor_ broadcasts an unified set messages and data to a _XRInteractionReciever_, which then does what it wishes with this data to produce any desired interaction.
+Within the system are the base abstractions of an Interactor and an Interaction.  A [[XRInteractor]] broadcasts an unified set messages and data to a [[XRInteractionReciever]], which then does what it wishes with this data to produce any desired interaction.
 
-_XRInteractor_ components are added as children of an XRUserController. See the prefab 'StandardUserController' for a preconfigured example.
+[[XRInteractor]] components are added as children of an XRUserController. See the prefab 'StandardUserController' for a preconfigured example.
 
 - Default _XRInteractor_ components.
   - _XRLaserInteractor_
@@ -86,16 +86,14 @@ For further explanation refer to the [[XRInteractor section|XRInteractor]].
 
 ##### XRUserHead
 
-The _XRUserRoot_ must have a _XRUserHead_ prefab specified. The _XRUserHead_ represents the actual head of the user, and contains the XR Unity Camera, as well as any other functionality related to the head.
+The [[XRUserRoot]] must have a [[XRUserHead]] prefab specified. The [[XRUserHead]] represents the actual head of the user, and contains the XR Unity Camera, as well as any other functionality related to the head.
 
 For further explanation refer to the [[XRUserHead section|XRUserHead]].
 
 ##### XRInteractionEventReceiver
 
-This receives the events broadcast by the _XRInteractor_ components. Implement this class and override the appropriate methods, or subscribe to the appropriate events, to receive the data required to implement any interaction.
+This receives the events broadcast by the [[XRInteractor]] components. Implement this class and override the appropriate methods, or subscribe to the appropriate events, to receive the data required to implement any interaction.
 
 For further explanation refer to the [[XRInteractionEventReceiver section|XRInteractionEventReceiver]].
 
 #### Attachable & AttachableHolder
-
-The system comes with
