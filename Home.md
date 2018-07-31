@@ -72,7 +72,7 @@ For further explanation refer to the [[XRUserController section|XRUserController
 
 ##### XRInteractor Components
 
-Within the system are the base abstractions of an Interactor and an Interaction.  A [[XRInteractor]] broadcasts an unified set messages and data to a [[XRInteractionReciever]], which then does what it wishes with this data to produce any desired interaction.
+Within the system are the base abstractions of an Interactor and an Interaction.  A [[XRInteractor]] broadcasts an unified set messages and data to a [[XRInteractionReceiver]], which then does what it wishes with this data to produce any desired interaction.
 
 [[XRInteractor]] components are added as children of an XRUserController. See the prefab 'StandardUserController' for a preconfigured example.
 
