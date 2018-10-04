@@ -15,8 +15,8 @@ This Library provides similar abstraction to what is found in VRTK, Windows MR, 
 1. Add submodule entries for Common and XRInteraction libraries.
 
 ```
-git submodule add https://bitbucket.fjordnet.com/scm/virtualreality/unitylib-xrinteraction.git Assets/Fjord/UnityLIB-XRInteraction
-git submodule add https://bitbucket.fjordnet.com/scm/virtualreality/unitylib-common.git Assets/Fjord/UnityLIB-Common
+git submodule add https://github.com/Fjordnet/UnityLIB-XRInteraction.git Assets/Fjord/UnityLIB-XRInteraction
+git submodule add https://github.com/Fjordnet/UnityLIB-Common.git Assets/Fjord/UnityLIB-Common
 ```
 
 ###### Setting up a User.
