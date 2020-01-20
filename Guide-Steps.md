@@ -6,4 +6,4 @@ An 'AttachableVisualizer' script can be added so that a guiding line will be sho
 <img width="252" alt="AttachableGuideStep" src="https://user-images.githubusercontent.com/50339797/72754620-f0869200-3b8d-11ea-97d3-fcc48656b8f2.png">
 Attachable Script
 ## Torque-able Guide Step
-<img width="2522" alt="TorquAbleGuideStep" src="https://user-images.githubusercontent.com/50339797/72761204-e621c380-3ba0-11ea-8888-9b04894d86c5.png">
+<img width="252" alt="TorquAbleGuideStep" src="https://user-images.githubusercontent.com/50339797/72761204-e621c380-3ba0-11ea-8888-9b04894d86c5.png">
