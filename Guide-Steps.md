@@ -7,4 +7,5 @@ An 'AttachableVisualizer' script can be added so that a guiding line will be sho
 ## Torquable Guide Step
 ### A Guide step used with a Torquable and another Object with a TorquableTool script Attached.
 The object with a Toquable guide steo msut have an Torquable script on it with at least one object set up as a TorquableTool assigned in the 'Torquable By' array.
+
 <img width="252" alt="TorquAbleGuideStep" src="https://user-images.githubusercontent.com/50339797/72761204-e621c380-3ba0-11ea-8888-9b04894d86c5.png">
